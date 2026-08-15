@@ -36,7 +36,7 @@ export const Hero: React.FC<HeroProps> = ({ onShopNow, onExplore }) => {
             {/* Massive Heading */}
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight leading-[0.95] text-white">
               WELCOME TO <br />
-              <span className="text-[#E53935]">DARK WORLD</span>
+              <span className="text-[#E53935]">DEMO WEBSITE</span>
             </h1>
 
             {/* Supporting Copy */}
