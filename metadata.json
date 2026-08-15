@@ -1,0 +1,6 @@
+{
+  "name": "KICKZ - Sneaker Store",
+  "description": "Modern high-conversion sneaker and athletic footwear e-commerce landing page with rich product exploration and interactive cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
